@@ -1,0 +1,10 @@
+{
+  "default": "example",
+  "profiles": [
+    {
+      "name": "example",
+      "base_url": "https://images.example.invalid/v1",
+      "api_key": "replace-with-your-image-api-key"
+    }
+  ]
+}

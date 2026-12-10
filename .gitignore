@@ -1,0 +1,28 @@
+# 本地配置与密钥
+config.json
+!skill/api-imagegen/config/config.json
+.env
+.env.*
+!.env.example
+
+# Python 运行环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 构建与生成产物
+build/
+dist/
+output/
+outputs/
+*.egg-info/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
