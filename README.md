@@ -158,7 +158,7 @@ api-image-gen-skill/
     ├── references/          提示词、参数与排障指引
     ├── agents/              Agent 界面元数据
     ├── assets/              Skill 图标
-    └── LICENSE              安装包许可
+    └── licenses/LICENSE     安装包许可
 ```
 
 ## 兼容范围与许可

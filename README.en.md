@@ -158,7 +158,7 @@ api-image-gen-skill/
     ├── references/          Prompting, parameters, and troubleshooting guidance
     ├── agents/              Agent UI metadata
     ├── assets/              Skill icon
-    └── LICENSE              Package license
+    └── licenses/LICENSE     Package license
 ```
 
 ## Compatibility and license

@@ -28,7 +28,7 @@ def example_config() -> bytes:
 
 def files():
     """选取入口、脚本、说明与图片资源，排除本地环境及运行产物。"""
-    for name in ("SKILL.md", "LICENSE", "VERSION"):
+    for name in ("SKILL.md", "licenses/LICENSE", "VERSION"):
         yield SKILL / name
     for directory, suffixes in (
         ("agents", {".yaml"}),
@@ -50,7 +50,8 @@ def main():
     if install == SKILL.resolve():
         parser.error("安装目录不能是源码目录")
 
-    shutil.copyfile(ROOT / "LICENSE", SKILL / "LICENSE")
+    (SKILL / "licenses").mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(ROOT / "LICENSE", SKILL / "licenses/LICENSE")
     version = (SKILL / "VERSION").read_text(encoding="utf-8").strip()
     selected = list(files())
     example = example_config()
