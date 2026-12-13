@@ -32,13 +32,17 @@
 
 ### 手动安装
 
-1. 前往 [最新 Release](https://github.com/GAATTC0/api-image-gen-skill/releases/latest)，从 Assets 下载最新的 Skill 安装包（api-imagegen-版本号.zip）并解压。
-2. 将整个 `api-imagegen/` 目录放入目标 Agent 的 Skills 目录。
-3. 准备 Python 3.10 或更高版本；普通生成无需安装第三方依赖。
-4. 在 `config/config.json` 填写实际图片 API 信息，并将默认组设为实际配置名称。
-5. 按目标 Agent 的方式重新加载 Skill。
+**方式一：命令安装（推荐）**
 
-也可以从仓库取出 `skill/api-imagegen/`，按同样的目录结构安装。需要本地缩放或裁剪时，在安装副本的 Python 环境中额外安装 Pillow。
+```bash
+npx skills add GAATTC0/api-image-gen-skill
+```
+
+按提示选择目标 Agent，Skill 会自动装入对应 Skills 目录。命令安装取仓库最新版。
+
+**方式二：下载 Release 压缩包**
+
+前往[最新 Release](https://github.com/GAATTC0/api-image-gen-skill/releases/latest)，下载 `api-imagegen-<版本号>.zip` 并解压，将 `api-imagegen/` 目录放入目标 Agent 的 Skills 目录。压缩包为正式发布版。
 
 ## 项目介绍
 
